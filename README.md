@@ -1,6 +1,6 @@
 # Learning More from the Same Information
 
-**Preprint v1** · [English PDF](preprint/redundant-supervision-preprint-v1-en.pdf) · [中文 PDF](preprint/redundant-supervision-preprint-v1-zh.pdf)
+**Preprint** · [中文 PDF (v3.1)](preprint/redundant-supervision-preprint-v3.1-zh.pdf) · [English PDF (v1)](preprint/redundant-supervision-preprint-v1-en.pdf)
 
 Can a classifier learn more from each labeled example if we ask it to predict the same label in several different ways?
 
